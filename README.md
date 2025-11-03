@@ -2,8 +2,8 @@
 
 **Course/Project:** Advanced Data Mining for Data-Driven Insights and Predictive Modeling  
 **Deliverable:** 1 — Data Collection, Cleaning, and Exploration  
-**Author:** _Your Name Here_  
-**Date:** 2025-11-03
+**Author:**Sining Yang
+**Date:** 2025-11-02
 
 ---
 
